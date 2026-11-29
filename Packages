@@ -565,15 +565,15 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/zzfilter/js.json
 
 Package: com.local.birthdaycountdown
 Architecture: iphoneos-arm64
-Version: 1.0.54
+Version: 1.0.55
 Maintainer: 承诺
 Depends: firmware (>= 14.0), preferenceloader
-Filename: debs/可视提醒1.54最终11月19日包.deb
-Size: 138988
-MD5sum: 56ccf2ea42afd071630855e08e3848ef
-SHA1: f31d0d645c531301501c296c6bada69aeffeab3c
-SHA256: 2dc3d5c03e681a1106a4e497467a86728c18792f666381039e250007187cbaf1
-SHA512: bbb738b332da078970cff50b824ee0ce9bf8d0cee3d8494f9b21aa0eb3943c52feecc188219596812d6f7f057656dd47e7854404f14c680df27566e110177915
+Filename: debs/可视提醒1.55修复悬浮备忘颜色.deb
+Size: 141528
+MD5sum: 1f67fa8bc819a7bc859964bb6e65c117
+SHA1: 11f585b8fcc5de600f3c719db1f84d1925d2b0be
+SHA256: c202283358e499ca2192d024c546cd4c6ccc5d66518942bf2362832d216e961f
+SHA512: 0dd950d5081989d85ba961246fbeaf68837a3122bcb52796a4fa140deb4c4604ca4b84ffbfb0d1d9903a35f55db65a720bad42c7a1551b0fe83660087dcb82f0
 Section: 自用
 Description: 可视提醒：纪念日倒计时与每日定时提醒。
  .
@@ -39931,6 +39931,27 @@ Name: 截图套壳破解版
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/screenrecording.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/screenrecording/js.json
+
+Package: com.minis.filescleanui
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Maintainer: 承诺
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0)
+Conflicts: com.minis.filesmultiselect
+Filename: debs/文件管理精简优化.deb
+Size: 147144
+MD5sum: 5c1cea027cfec052f90076087324b3f5
+SHA1: 706e4f80b566a63e1f6ff64c206c5270ac619020
+SHA256: a5b8dbae057c95e680e969d4f3188726d216233cec014403d362fc5e522cb745
+SHA512: da24dfc70ff8ba067378b719fd72fd8dcb157e072550f8019a99f3d43da351c107500e09737d2bde44bb6f4928d7ae53d486da06be985233528e8df8393cb912
+Section: 插件
+Description: 精简 iOS 16「文件」应用的菜单与底栏
+ 插件作者：承诺。
+ 隐藏底栏「共享」，保留「最近」与「浏览」；精简常用菜单，调整首页标题与多选完成入口。
+ 外部文件选择器使用独立底栏模块，不接管原生打开、取消或文件操作。
+ 适用于 iOS 16 / RootHide。安装后请注销，并先用测试文件验证兼容性。
+Name: 文件菜单与底栏精简
+Author: 承诺
 
 Package: cn.llld.skineditor
 Architecture: iphoneos-arm64e
