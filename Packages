@@ -38951,6 +38951,27 @@ Author: limneos
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
+Package: org.privacycamera.ios
+Architecture: iphoneos-arm64
+Version: 5.2.0-28+coexist4
+Installed-Size: 700
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/org.privacycamera.ios_5.2.0-28_coexist4_iphoneos-arm64.deb
+Size: 95372
+MD5sum: e3bed58fb1ba578f4aee2501e012d0db
+SHA1: 551e6bbac9921ae338af0809d6eea4cf1fc52d5f
+SHA256: d66a22332ed3f920c2bcabfd8d5f941a0af83ff273b1c1239efe309f7e9bb2b6
+SHA512: 05ebd463288b3b0d51c6fdc2fd9dd58092183ae085ad69c5aa35c051bae823ba92edfce434914ff765abd3ace90adbe3305637f55165cd092609e09249373eab
+Section: 插件
+Description: 隐私相机独立新版，与原包名区分。
+ * 新增播放视频期间录像开关，可在播放中继续录像。
+ * 新增独立麦克风录音，可通过音量键手势开始/停止。
+ * 新增录音快捷指令 URL：prefs:root=camera_audio。
+ * 系统快捷链接：prefs:root=camera_toggle（开关）、prefs:root=camera_video（录像）、prefs:root=camera_photo（拍照）、prefs:root=camera_audio（录音）、prefs:root=camera_switch（切换镜头）。
+Name: 隐私相机（新版）
+Icon: https://axs66.github.io/pro/icon/yincamera.png?coexist4=1
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/yincamera/js.json
+
 Package: org.shallowdream.dockpages
 Architecture: iphoneos-arm64
 Version: 1.0.3
