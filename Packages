@@ -447,24 +447,6 @@ Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
-Package: xyz.cypwn.sneakycam
-Architecture: iphoneos-arm64e
-Version: 2.2.2
-Maintainer: CyPwn
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate, preferenceloader, cy+cpu.arm64v8 | oldabi-xina | oldabi
-Filename: debs/SneakyCam_隐私相机_2.2.2_iphoneos-arm64e.deb
-Size: 106256
-MD5sum: f46a0ea0ecb2b289b7ceb76592d51233
-SHA1: 728f21137013153281ec9d92acb446e9990c11cd
-SHA256: f7ee8e5affbb1286a595f5a20d9a1882a56f5d8f56537cc2741a641b2699a4fb
-SHA512: 86f19a304ffe0c43be1c5efd9a60c5306a05ad5844303c4c036912a833dada367f6b7dfc39c88d62e37bc2ed4a174c112cf441ef8d76f1838bb91d5b35fd50c6
-Section: 自用
-Description: 16系统隐根专用，请合理合法使用
-Name: 隐私相机
-Author: Spark
-icon: https://huayuarc.github.io/icon/SneakyCam.png
-
 Package: cn.octoforce.squidextender
 Architecture: iphoneos-arm64e
 Version: 3.7.4
@@ -38953,24 +38935,30 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 
 Package: org.privacycamera.ios
 Architecture: iphoneos-arm64
-Version: 5.2.0-28+coexist4
+Version: 88.88
 Installed-Size: 700
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/org.privacycamera.ios_5.2.0-28_coexist4_iphoneos-arm64.deb
-Size: 95372
-MD5sum: e3bed58fb1ba578f4aee2501e012d0db
-SHA1: 551e6bbac9921ae338af0809d6eea4cf1fc52d5f
-SHA256: d66a22332ed3f920c2bcabfd8d5f941a0af83ff273b1c1239efe309f7e9bb2b6
-SHA512: 05ebd463288b3b0d51c6fdc2fd9dd58092183ae085ad69c5aa35c051bae823ba92edfce434914ff765abd3ace90adbe3305637f55165cd092609e09249373eab
+Filename: debs/org.privacycamera.ios_88.88_iphoneos-arm64.deb
+Size: 95540
+MD5sum: d7f49a6e2e2e53fcf10a5c1c3a3945cf
+SHA1: 09c55940b8f810b998a773e105e4dd6003a7ade4
+SHA256: f8d2c68bdbd247678485ff5183a9c3a81936737329d0108982b549a219f5f9d6
+SHA512: 7ac5c62951ba9bd5590c3bdfe6aa68dd95d29175bc99bb71a69f31e2e60a12f0d414b1d301ef9a968e01166629ec8811accaa0b89cbe292f9a4cd374fb31d25c
 Section: 插件
-Description: 隐私相机独立新版，与原包名区分。
- * 新增播放视频期间录像开关，可在播放中继续录像。
- * 新增独立麦克风录音，可通过音量键手势开始/停止。
- * 新增录音快捷指令 URL：prefs:root=camera_audio。
- * 系统快捷链接：prefs:root=camera_toggle（开关）、prefs:root=camera_video（录像）、prefs:root=camera_photo（拍照）、prefs:root=camera_audio（录音）、prefs:root=camera_switch（切换镜头）。
+Description: 隐私相机 - 后台/锁屏静默录像插件。
+ * 1.支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 2.支持录像中切换前后摄像头
+ * 3.支持播放视频时开启录像
+ * 4.支持独立麦克风录音
+ * 5.内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 6.支持系统 URL 深链接：
+ * 插件开关：prefs:root=camera_toggle
+ * 切换镜头：prefs:root=camera_switch
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 录音：prefs:root=camera_audio
 Name: 隐私相机（新版）
 Icon: https://axs66.github.io/pro/icon/yincamera.png?coexist4=1
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/yincamera/js.json
 
 Package: org.shallowdream.dockpages
 Architecture: iphoneos-arm64
